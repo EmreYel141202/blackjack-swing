@@ -1,5 +1,7 @@
 # Blackjack in Java
 
+**Joint project by [Emre Yel](https://github.com/EmreYel141202) and [Beril Akoğuz](https://github.com/berilakoguz).**
+
 A desktop card game with configurable deck count, dealer rules, splitting, doubling and local high scores.
 
 ![Blackjack in Java running on the desktop](docs/preview.png)
